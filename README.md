@@ -1,5 +1,7 @@
 # Character Card Tools
 
+![A workshop press making blank trading cards under a green lamp](images/card-press.jpg)
+
 Small free tools to make, check and convert AI character cards.
 
 **[Open the tools in your browser](https://pacslim.github.io/character-card-tools/)**
