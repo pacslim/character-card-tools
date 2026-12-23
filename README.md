@@ -30,7 +30,10 @@ python text_squeeze.py notes.md -o notes_short.md
 It leaves negations, numbers, conditions, `{{macros}}`, code and quoted text alone. It is a first pass and can drop small words such as "is", so read the result before you use it.
 
 ## Licence
-No licence has been chosen yet. Use the tools freely; ask before you republish the code.
+Use, change and share it, also commercially, as long as you keep the credit.
+
+- **Code:** [MIT](LICENSE)
+- **Texts and the Lantern example:** [CC BY 4.0](LICENSE-CC-BY). Credit: *Milscap, WSFM*
 
 ## Made by
 Milscap ([@RecognizesReal](https://x.com/RecognizesReal)) of Weird Science 'N Freakin' Magick (WSFM), with AI help. Part of the free tools shared with [The Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/).
