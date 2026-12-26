@@ -31,6 +31,18 @@ python text_squeeze.py notes.md -o notes_short.md
 ```
 It leaves negations, numbers, conditions, `{{macros}}`, code and quoted text alone. It is a first pass and can drop small words such as "is", so read the result before you use it.
 
+## And now, a word from our sponsor: us
+
+[![Tavern Card Maker: a slime innkeeper with a candle in his mug, and a big playing card with a knight](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-tavern-card.jpg)](https://pacslim.github.io/character-card-tools/tavern_card_maker.html)
+
+*Hides a whole character inside one picture. The picture never tells.*
+
+[![Platform Converter: a mechanic presses a button on a big green machine that smiles back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-converter.jpg)](https://pacslim.github.io/character-card-tools/platform_converter.html)
+
+*Your character is moving house. We carry the boxes.*
+
+More adverts, all for free things, are on [the toolkit of the Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads).
+
 ## Licence
 Use, change and share it, also commercially, as long as you keep the credit.
 
